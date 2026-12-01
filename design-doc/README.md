@@ -44,7 +44,7 @@ Each update has a status:
 - **Decide**: not settled yet. The section gives the options. The outline shows what this draft suggests: do it, do a smaller version, or leave it for later.
 - **Not this round**: a good idea that waits for a later version. The section says why.
 
-The statuses in this draft are proposals. The students who review a section settle them, as described under Reviewing a section.
+The statuses in this draft are proposals. The students who review the doc settle them, as described in [How to review](instructions.md).
 
 Each update has a size: **S** is a few hours of work for the coding agent, **M** is about a day, **L** is several days or touches many files.
 
@@ -56,17 +56,11 @@ Suggestions are cited by pull request and item number:
 - `Code reading` marks a problem nobody reported. It was found while reading the code for this doc.
 - `Needed by ...` marks a building block that several updates share.
 
-## Reviewing a section
+## Reviewing the doc
 
-The instructor assigns the sections. When you review one, check three things:
+[How to review](instructions.md) takes you through it: how to find the updates that came from your suggestions, what to check, how to send a change as a pull request, and how to work with an AI agent if you use one.
 
-1. Is your suggestion there, and does the update say what you meant? Appendix A shows where each suggestion went.
-2. Is each step under "How it should behave" clear enough that two people would build the same thing?
-3. Is anything missing: a case the update forgets, or a check that would not catch a mistake?
-4. For each update marked Decide, make the call. Pick one of the options, change the status to Do this round or Not this round, and add a sentence that says why. You may disagree with what the draft suggests.
-5. Answer the open questions at the end of the section, and move each answer into the update it belongs to. If a question can only be answered by the instructor, such as a budget or a fact about the live site, leave it and add "for the instructor".
-
-Send your changes as a pull request to `STAT689-project` that edits the section file. Keep one pull request to one section.
+In short: find your pull request number, look it up in Appendix A, read the updates it points to, and propose changes to the section files. You may change any other part of the doc as well. The README and the two appendices are built by a script, so do not edit them.
 
 ## Outline
 

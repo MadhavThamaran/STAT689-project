@@ -6,7 +6,7 @@ The order in which the coding agent builds the updates. An update comes after ev
 
 1. Build one update at a time, as one change that can be reviewed on its own. Name the update id in the change.
 2. An update is done when every check under its "How we check it" passes, and the checks of updates built earlier still pass.
-3. Build only updates whose status is Do this round. An update marked Decide waits until the review of its section has settled it.
+3. Build only updates whose status is Do this round. An update marked Decide waits until the review has settled it.
 4. When an update changes how the website works for students, change the site guide file in the same piece of work (TA-10 says where it is). The welcome guide and the TA both read it.
 5. Follow the ten rules in section 12 in every update.
 6. Where a section says "Not verified", check it in the code or on the running site before building on it, and correct the section if it was wrong.
